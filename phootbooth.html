@@ -1,0 +1,286 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Our Little Photo Booth ♡</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=DM+Mono&display=swap');
+
+*{box-sizing:border-box;margin:0;padding:0}
+
+body{
+ background:#eee3d1;
+ color:#3b2c24;
+ font-family:'DM Mono',monospace;
+ text-align:center;
+ padding:20px;
+}
+
+header{padding:30px 10px}
+h1,h2,h3{font-family:'Playfair Display',serif}
+h1{font-size:clamp(35px,7vw,55px);color:#963f38}
+header p{font-size:12px;color:#806d5b;margin:10px}
+
+.container{max-width:650px;margin:auto}
+
+.card{
+ background:#fffaf1;
+ border:1px solid #d6c3a8;
+ padding:25px;
+ margin:20px 0;
+ box-shadow:5px 6px 0 #c9b69c;
+ border-radius:5px;
+}
+
+h2{margin-bottom:15px;color:#963f38}
+
+input,button{
+ width:100%;
+ padding:14px;
+ margin:8px 0;
+ font-family:inherit;
+}
+
+input{
+ border:1px solid #d6c3a8;
+ background:#fff;
+}
+
+button{
+ background:#963f38;
+ color:white;
+ border:0;
+ cursor:pointer;
+}
+
+button:hover{background:#71302b}
+
+.secondary{background:#dfd0ba;color:#392b23}
+
+.code{
+ font-size:35px;
+ letter-spacing:8px;
+ color:#963f38;
+ margin:15px;
+}
+
+.camera{
+ background:#211b18;
+ padding:12px;
+ color:#fffaf1;
+ min-height:220px;
+ display:flex;
+ align-items:center;
+ justify-content:center;
+}
+
+.camera p{font-size:13px}
+
+.photo-grid{
+ display:grid;
+ grid-template-columns:repeat(2,1fr);
+ gap:10px;
+ margin:20px 0;
+}
+
+.photo{
+ background:#e9ddca;
+ border:7px solid white;
+ aspect-ratio:1;
+ display:flex;
+ align-items:center;
+ justify-content:center;
+ color:#806d5b;
+ font-size:12px;
+}
+
+.strip{
+ width:220px;
+ background:white;
+ padding:12px;
+ margin:20px auto;
+ box-shadow:0 3px 15px #0002;
+}
+
+.strip .photo{
+ margin-bottom:10px;
+ aspect-ratio:4/3;
+}
+
+.message{
+ padding:15px;
+ margin:10px 0;
+ border-bottom:1px dashed #d6c3a8;
+ font-size:12px;
+}
+
+.heart{color:#963f38}
+
+footer{
+ padding:30px;
+ font-size:11px;
+ color:#806d5b;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+ <p>A LITTLE PLACE FOR TWO HEARTS</p>
+ <h1>Our Little Photo Booth ♡</h1>
+ <p>Different places, one beautiful memory.</p>
+</header>
+
+<div class="container">
+
+<!-- CREATE BOOTH -->
+<section class="card">
+
+<h2>Welcome, Love ♡</h2>
+
+<p>Enter your name to create your special photo booth.</p>
+
+<input type="text" placeholder="Your name">
+
+<button>CREATE OUR BOOTH ♡</button>
+
+<p>──────── OR ────────</p>
+
+<input type="text" placeholder="Enter your person's booth code">
+
+<button class="secondary">JOIN YOUR PERSON ♡</button>
+
+</section>
+
+<!-- ROOM CODE -->
+<section class="card">
+
+<p>OUR PRIVATE BOOTH CODE</p>
+
+<div class="code">LOVE26</div>
+
+<button class="secondary">COPY BOOTH CODE</button>
+
+<p>Share this code with your special person.</p>
+
+</section>
+
+<!-- ANNIVERSARY -->
+<section class="card">
+
+<h2>Our Little Story ♡</h2>
+
+<p>Every day with you is a beautiful memory.</p>
+
+<input type="date">
+
+<h1>♡ 00 DAYS ♡</h1>
+
+<p>And forever to go...</p>
+
+</section>
+
+<!-- CAMERA -->
+<section class="card">
+
+<h2>Let's Take Some Pictures 📸</h2>
+
+<p>Four moments, four memories.</p>
+
+<div class="camera">
+<p>📷 YOUR CAMERA WILL APPEAR HERE</p>
+</div>
+
+<button>START CAMERA</button>
+<button>TAKE PHOTO ♡</button>
+
+<div class="photo-grid">
+<div class="photo">PHOTO 01</div>
+<div class="photo">PHOTO 02</div>
+<div class="photo">PHOTO 03</div>
+<div class="photo">PHOTO 04</div>
+</div>
+
+<button>FINISH MY TURN ♡</button>
+
+</section>
+
+<!-- COUPLE GALLERY -->
+<section class="card">
+
+<h2>Our Memories Together</h2>
+
+<h3>YOU ♡</h3>
+
+<div class="photo-grid">
+<div class="photo">YOUR PHOTO 01</div>
+<div class="photo">YOUR PHOTO 02</div>
+<div class="photo">YOUR PHOTO 03</div>
+<div class="photo">YOUR PHOTO 04</div>
+</div>
+
+<h3>YOUR PERSON ♡</h3>
+
+<div class="photo-grid">
+<div class="photo">HER PHOTO 01</div>
+<div class="photo">HER PHOTO 02</div>
+<div class="photo">HER PHOTO 03</div>
+<div class="photo">HER PHOTO 04</div>
+</div>
+
+</section>
+
+<!-- PHOTO STRIP -->
+<section class="card">
+
+<h2>Our Little Photo Strip ♡</h2>
+
+<div class="strip">
+<div class="photo">MEMORY 01</div>
+<div class="photo">MEMORY 02</div>
+<div class="photo">MEMORY 03</div>
+<div class="photo">MEMORY 04</div>
+
+<p style="padding:10px;font-family:serif">
+Together, even from far away ♡
+</p>
+</div>
+
+<button>DOWNLOAD OUR MEMORIES</button>
+
+</section>
+
+<!-- LOVE MESSAGES -->
+<section class="card">
+
+<h2>Little Love Letters 💌</h2>
+
+<input type="text" placeholder="Write something sweet...">
+
+<button>SEND YOUR LOVE ♡</button>
+
+<div class="message">
+<strong>YOU:</strong>
+I miss you every single day. ♡
+</div>
+
+<div class="message">
+<strong>YOUR PERSON:</strong>
+Distance means nothing when someone means everything.
+</div>
+
+</section>
+
+</div>
+
+<footer>
+MADE WITH LOVE ♡<br><br>
+TWO HEARTS · ONE STORY · FOREVER
+</footer>
+
+</body>
+</html>
